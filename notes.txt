@@ -1,0 +1,8 @@
+#first run this command on terminal
+
+pip install streamlit torch wfdb pywavelets scipy numpy matplotlib
+
+
+#next command to run streamlit
+
+python -m streamlit run app.py
